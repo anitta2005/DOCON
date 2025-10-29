@@ -1,0 +1,32 @@
+body { font-family: Arial, sans-serif; margin: 20px; background:#f4f8ff; }
+header { margin-bottom: 20px; }
+h1 { color:#004080; }
+h2 { margin-top:20px; color:#007bff; }
+
+.back-btn {
+    display:inline-block; padding:6px 12px; background:#007bff; color:white; border-radius:5px;
+    border:none; cursor:pointer; text-decoration:none;
+}
+.back-btn:hover { background:#0056b3; }
+
+table { width:100%; border-collapse: collapse; margin-top:10px; background:white; }
+th, td { border:1px solid #ccc; padding:10px; text-align:center; }
+th { background:#007bff; color:white; }
+tr:nth-child(even) { background:#f9f9f9; }
+
+/* Status colors */
+.status-pending { color:orange; font-weight:bold; }
+.status-confirmed { color:green; font-weight:bold; }
+.status-cancelled { color:red; font-weight:bold; }
+.status-disabled { color:#666; font-weight:bold; }
+
+/* Buttons */
+.btn { padding:6px 12px; border:none; border-radius:5px; cursor:pointer; font-size:14px; transition:0.3s; }
+.btn-confirm { background:#28a745; color:white; }
+.btn-confirm:hover:not(:disabled) { background:#218838; }
+.btn-cancel { background:#dc3545; color:white; }
+.btn-cancel:hover:not(:disabled) { background:#c82333; }
+.btn-disabled { background:#b0b0b0 !important; color:#666 !important; cursor:not-allowed !important; }
+
+/* Past appointments */
+.past-appointment { background:#e0e0e0; color:#666; }

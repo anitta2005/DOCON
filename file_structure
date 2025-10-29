@@ -1,0 +1,40 @@
+docon_backup_extracted/
+│── register.php
+│── about.html
+│── all_login.php
+│── booking.php
+│── composer.json
+│── composer.lock
+│── dashboard.php
+│── doctor.php
+│── get_doctors.php
+│── get_times.php
+│── home.php
+│── index.html
+│── login.php
+│── logout.php
+│
+├── admin/
+│   ├── dashboard.php
+│   ├── db_connect.php
+│   ├── doctor.php
+│   ├── home.php
+│   ├── login.php
+│   ├── logout.php
+│   ├── mail_helper.php
+│   ├── remainder.php
+│   ├── send_reminders.php
+│   ├── user.php
+│   │
+│   ├── css/
+│   │   ├── appointment.css
+│   │   ├── dasboard.css
+│   │   ├── doctor.css
+│   │   ├── home.css
+│   │   ├── login.css
+│   │   └── user.css
+│   │
+│   └── vendor/
+│       ├── autoload.php
+│       ├── composer/...
+│       └── phpmailer/...

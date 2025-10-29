@@ -1,0 +1,37 @@
+/* Base Styles */
+body { font-family: Arial, sans-serif; margin: 0; background: #f8f9fa; }
+
+/* Header */
+header { background: linear-gradient(135deg, #2c5aa0, #1e3a5f); color: white; padding: 1rem; }
+nav { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; }
+.logo { font-weight: bold; font-size: 1.5rem; }
+.nav-links { list-style: none; display: flex; gap: 1.5rem; margin: 0; padding: 0; }
+.nav-links a { color: white; text-decoration: none; font-weight: 500; }
+
+/* Hero Section */
+.hero { text-align: center; padding: 3rem 1rem; background: #e3f2fd; }
+.cta-button { background: #2c5aa0; color: white; padding: 10px 20px; border-radius: 25px; text-decoration: none; font-weight: bold; }
+.cta-button:hover { background: #1e3a5f; }
+
+/* Alerts */
+.alert-success { background:#d4edda; color:#155724; padding:10px; margin:15px auto; border:1px solid #c3e6cb; border-radius:6px; max-width:800px; }
+.alert-error { background:#f8d7da; color:#721c24; padding:10px; margin:15px auto; border:1px solid #f5c6cb; border-radius:6px; max-width:800px; }
+
+/* Appointments Table */
+.appointments-container { max-width:1000px; margin:2rem auto; background:white; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+.appointments-table { width:100%; border-collapse:collapse; margin-top:1rem; }
+.appointments-table th, .appointments-table td { border:1px solid #ddd; padding:10px; text-align:center; }
+.appointments-table th { background:#2c5aa0; color:white; }
+.cancel-btn { background:#e74c3c; color:white; border:none; padding:6px 12px; border-radius:6px; cursor:pointer; text-decoration:none; font-size: 0.9rem; }
+.cancel-btn:hover { background:#c0392b; }
+
+/* Status Labels */
+.status { padding:6px 10px; border-radius:6px; font-weight:bold; }
+.status.Pending { background:#fff3cd; color:#856404; }
+.status.Confirmed { background:#d4edda; color:#155724; }
+.status.Completed { background:#cce5ff; color:#004085; }
+.status.Cancelled { background:#f8d7da; color:#721c24; }
+
+/* Logout Button */
+.logout-btn { background: #e74c3c; color: white; padding: 6px 12px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+.logout-btn:hover { background: #c0392b; }
